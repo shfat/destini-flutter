@@ -1,10 +1,10 @@
-# 🧭 Destini - Interactive Story Adventure App
+# Destini - Interactive Story Adventure App
 
 A modern Flutter-based interactive storytelling game where users shape the story by making choices. Each decision leads to a different narrative path, creating a simple but engaging "Choose Your Own Adventure" experience.
 
 ---
 
-## 🎯 Project Overview
+## Project Overview
 
 Destini is a practice project built to demonstrate core Flutter concepts such as state management, object-oriented programming, and separation of logic from UI.
 
@@ -12,18 +12,18 @@ The app presents a story scenario with two possible choices at each step. Based 
 
 ---
 
-## ✨ Features
+## Features
 
-- 🌍 Interactive storytelling with branching paths
-- 🔀 Multiple story outcomes based on user decisions
-- ⚙️ Dynamic UI updates using Flutter `setState()`
-- 🧠 Clean separation between UI and logic layers
-- 🔁 Restart functionality without restarting the app
-- 🎨 Simple modern dark-themed UI with background image
+- Interactive storytelling with branching paths
+- Multiple story outcomes based on user decisions
+- Dynamic UI updates using Flutter `setState()`
+- Clean separation between UI and logic layers
+- Restart functionality without restarting the app
+- Simple modern dark-themed UI with background image
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 lib/
 
@@ -36,7 +36,7 @@ lib/
 
 ---
 
-## 🧠 Key Concepts Used
+## Key Concepts Used
 
 - StatefulWidget for dynamic UI updates
 - setState() for real-time state changes
@@ -46,7 +46,7 @@ lib/
 
 ---
 
-## ⚙️ How It Works
+## How It Works
 
 1. App starts with an initial story node
 2. User is presented with two choices
@@ -56,7 +56,7 @@ lib/
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
 - Flutter
 - Dart
